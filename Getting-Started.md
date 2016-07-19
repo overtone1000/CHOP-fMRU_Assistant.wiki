@@ -2,3 +2,26 @@
 To quickly get started with the application, simply [download this zip file](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip), which contains the current stable release version. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ApplicationExe.JPG)
+
+## Configuring the Database
+The program maintains a directory containing the various studies that are imported. This must be configured the first time the program is used by a user on a particular workstation. First, create a directory in your file system that will be dedicated to this purpose and change this setting by choosing _Settings_ from the menu.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/Main%20Form.JPG)
+
+Select _Change Directory_.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DirectorySelect1.JPG)
+
+Select the directory that will contain the database and click _OK_.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DirectorySelect2.JPG)
+
+_Save_ the change.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DirectorySelect3.JPG)
+
+The program will organize the studies within this directory by patient and by accession number. In the example database below, there are two patients, each of which contains a study.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DatabaseStructure.JPG)
+
+The directory for each study contains an **input_files** directory, which contains the imported images. The **input_files** directory also contains an **excluded** directory. This is used when preparing the study for import into CHOP-fMRU and will contain portions of the study that do not need to be imported. The **output_files** directory will be used after functional analysis to prepare DICOM files for uploading to PACS.
