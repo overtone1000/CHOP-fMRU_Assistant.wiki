@@ -3,12 +3,12 @@
 ## Topics
 
 1. [Getting Started](#getting-started)
-2. Configuration
-3. Importing a Study
-4. Changing to a Different Study
-5. Deleting a Study
-6. Editing the Study
-7. Converting CHOP-fMRU Output to DICOM Files
+2. [Configuration](#configuration)
+3. [Importing a Study](#importing-a-study)
+4. [Changing to a Different Study](#changing-to-a-different-study)
+5. [Deleting a Study](#deleting-a-study)
+6. [Editing the Study](#editing-the-study)
+7. [Converting CHOP-fMRU Output to DICOM Files](#converting-chop-fmru-output-to-dicom-files)
 
 ## Getting Started
 To quickly get started with the application, simply [download this zip file](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip), which contains the current stable release version. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
