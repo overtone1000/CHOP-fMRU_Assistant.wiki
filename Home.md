@@ -13,6 +13,8 @@
 ## Getting Started
 To quickly get started with the application, simply [download this zip file](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip), which contains the current stable release version. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
 
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ApplicationExe.JPG)
+
 ## Configuration
 The program maintains a directory containing the various studies that are imported. Create a directory in your file system that will be dedicated to this purpose and change this setting by choosing _Settings_ from the menu. Select _Change Directory_. Select the directory that will contain the database and click _OK_. _Save_ the change.
 
