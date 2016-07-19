@@ -19,7 +19,7 @@ This open source project available under the simplified BSD license. It relies o
 
 ## Getting Started
 
-To quickly get started with the application, simply [download the most recent stable release](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip) (this is the **CHOP-fMRU_Assistant_Release.zip** file, which can be found in the git directory). Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
+To quickly get started with the application, simply [navigate to the zipfile of the most recent stable release](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/CHOP-fMRU_Assistant_Release.zip) and download the file. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
 
 ## Developers
 
