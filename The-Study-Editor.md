@@ -1,4 +1,3 @@
-##Editing the Study
 The study can be edited to make importing into CHOP-fMRU feasible. Change to the study of interest using the _Change Study_ dialog as above. Then, click the _Study Editor_ button. The program will analyze all images for this study, which can be tracked with the progress bar at the bottom of the form. After processing is done, the Study Editor form will appear.
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/Study%20Editor.JPG)
