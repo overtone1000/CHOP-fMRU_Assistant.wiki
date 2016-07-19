@@ -17,6 +17,8 @@ To quickly get started with the application, simply [download this zip file](htt
 The program maintains a directory containing the various studies that are imported. Create a directory in your file system that will be dedicated to this purpose and change this setting by choosing _Settings_ from the menu. Select _Change Directory_. Select the directory that will contain the database and click _OK_. _Save_ the change.
 
 ## Importing a Study
+Raw DICOM files must first be acquired from your PACS. While your imaging library may be able to perform this task for you, it is more convenient to configure a DICOM Network utility to download the files directly from PACS. We use the [Santec DICOM Viewer](http://www.santec.lu/project/dicom/download), a free tool. Your PACS administrator will need to assist you with its configuration.
+
 To import a study into the database, open the _Study_ menu item and select _Import Study_. Navigate to the directory containing the DICOM files and click _OK_. **The import process can be time consuming, as all DICOM headers are fixed when imported.** Beware that the program will recursively add any DICOM found in this directory. This means that if multiple studies are contained in one directory, even if they are contained in subdirectories, these will be imported into the database. Once finished, the last imported study will be selected.
 
 ##Changing to a Different Study
@@ -30,6 +32,17 @@ The study can be edited to make importing into CHOP-fMRU feasible. Change to the
 
 Different series in the study can be selected with the ComboBox in the top left. The series are listed based on their Series UIDs, which are normally hidden in a PACS environment. Selecting a series will show the series description underneath the ComboBox. The images for the study will be sorted by time and position and represented as a grid in the panel on the left. The selected image will be displayed on the right. The grid on the left can be navigated by clicking and using the arrow keys.
 
-CHOP-fMRU requires that only dynamic images be imported. Other series can be excluded by clicking the _Exclude series_ button. These are moved to the **exclude** directory within the **input_files** directory of the CHOP-fMRU_Assistant database.
+Series and images can be excluded, a useful tool to prepare the study for import into CHOP-fMRU. Excluded files are not deleted but are instead moved to the **exclude** directory within the **input_files** directory of the CHOP-fMRU_Assistant database. If you want to undo exclusion and reset the study to its original state, clicking _Restore excluded portions_ will move all files from the **exclude** directory back to the parent **input_files** directory.
 
-CHOP-fMRU also requires that the dynamic series be complete. That is, every slice position and every time within the square grid has an associated image. If there are missing images, the import will fail. This can be addressed by excluding any slice positions or times from the study that do not contain enough members. Select the desired image and click _Exclude this time_ or _Exclude this position_, as desired. 
+CHOP-fMRU requires that only dynamic images be imported. Other series can be excluded by clicking the _Exclude series_ button. Do this until only dynamic images are left. The CHOP-fMRU creators also recommend high quality MIPs for inclusion, but we have not used these as the CHOP-fMRU will also generate MIPs from the individual dynamic images.
+
+CHOP-fMRU also requires that the dynamic series be complete. That is, every slice position and every time within the square grid has an associated image. If there are missing images, the import will fail. This can be addressed by excluding any slice positions or times from the study that do not contain enough members. Select the desired image and click _Exclude this time_ or _Exclude this position_, as desired.
+
+CHOP-fMRU cannot handle an excessive number of images. This problem was encountered at our institution when the matrix size was set too large for a study. To address this, tools were also included to exclude images from before or after a certain time or slice position. The corresponding buttons are also available.
+
+## Converting CHOP-fMRU Output to DICOM Files
+Once the fMRU analysis has been completed, it may be desirable to upload images of the results to PACS. While the paid version of IDL can create DICOM files, the free version cannot. The results can be exported as image files, however, and CHOP-fMRU_Assistant can then create DICOM files. These can be uploaded to PACS and will show up as an additional series in the original study.
+
+First, change the study as above to the study of interest. **This step is important, as the software will use the DICOM headers from the selected study to create new DICOM files. Choosing the wrong study in this step will cause the results to be associated with the _wrong_ patient.** Click the _Images to DICOM_ button. Navigate to the directory containing the images exported from CHOP-fMRU and select all images that will be published to PACS, by either holding the Ctrl key and selecting multiple items or by pressing Ctrl+A to select all items. Click _OK_.
+
+The DICOM files will be created and stored in the **output_files** directory for the study in the database. Upload these files to your PACS using a DICOM network utility. Again, we use the [Santec DICOM Viewer](http://www.santec.lu/project/dicom/download) for this purpose.
