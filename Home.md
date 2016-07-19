@@ -3,7 +3,7 @@
 ## Topics
 
 1. [Getting Started](#getting-started)
-2. [Configuration](#configuration)
+2. [Configuring the Database](#configuring-the-database)
 3. [Importing a Study](#importing-a-study)
 4. [Changing to a Different Study](#changing-to-a-different-study)
 5. [Deleting a Study](#deleting-a-study)
@@ -15,8 +15,8 @@ To quickly get started with the application, simply [download this zip file](htt
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ApplicationExe.JPG)
 
-## Configuration
-The program maintains a directory containing the various studies that are imported. Create a directory in your file system that will be dedicated to this purpose and change this setting by choosing _Settings_ from the menu.
+## Configuring the Database
+The program maintains a directory containing the various studies that are imported. This must be configured the first time the program is used by a user on a particular workstation. First, create a directory in your file system that will be dedicated to this purpose and change this setting by choosing _Settings_ from the menu.
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/Main%20Form.JPG)
 
@@ -31,6 +31,12 @@ Select the directory that will contain the database and click _OK_.
 _Save_ the change.
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DirectorySelect3.JPG)
+
+The program will organize the studies within this directory by patient and by accession number. In the example database below, there are two patients, each of which contains a study.
+
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/DatabaseStructure.JPG)
+
+The directory for each study contains an **input_files** directory, which contains the imported images. The **input_files** directory also contains an **excluded** directory. This is used when preparing the study for import into CHOP-fMRU and will contain portions of the study that do not need to be imported. The **output_files** directory will be used after functional analysis to prepare DICOM files for uploading to PACS.
 
 ## Importing a Study
 Raw DICOM files must first be acquired from your PACS. While your imaging library may be able to perform this task for you, it is more convenient to configure a DICOM Network utility to download the files directly from PACS. We use the [Santec DICOM Viewer](http://www.santec.lu/project/dicom/download), a free tool. Your PACS administrator will need to assist you with its configuration.
@@ -74,7 +80,7 @@ CHOP-fMRU requires that only dynamic images be imported. Other series can be exc
 
 CHOP-fMRU also requires that the dynamic series be complete. That is, every slice position and every time within the square grid has an associated image. If there are missing images, the import will fail. This situation is represented in the grid of the Study Editor form with red cells.
 
-![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/Study%20Editor.JPG)
+![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/Study%20Editor2.JPG)
 
 This problem can be addressed by excluding any slice positions or times from the study that do not contain enough members. Select the desired image and click _Exclude this time_ or _Exclude this position_, as desired.
 
