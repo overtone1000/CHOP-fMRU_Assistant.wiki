@@ -2,7 +2,7 @@
 
 ## Topics
 
-1. Getting Started
+1. [Getting Started](#getting-started)
 2. Configuration
 3. Importing a Study
 4. Changing to a Different Study
