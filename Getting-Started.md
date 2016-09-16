@@ -4,6 +4,9 @@ If you don't have the .NET framework installed, please visit the [.NET download 
 ## VC++ Runtime
 You may also need the latest version of the [Visual C++ Redistributable Package](https://support.microsoft.com/en-us/kb/2977003) if it was not installed with the .NET framework.
 
+## GDCM Runtime
+Please install the 64-bit Windows version of the [GDCM Runtime](https://github.com/malaterre/GDCM/releases), preferably [version 2.6.5](https://github.com/malaterre/GDCM/releases/download/v2.6.5/GDCM-2.6.5-Windows-x86_64.exe).
+
 ## Downloading the Software
 To quickly get started with the application, simply [download this zip file](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip), which contains the current stable release version. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
 
