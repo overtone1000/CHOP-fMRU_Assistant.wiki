@@ -1,11 +1,10 @@
 ## .NET 4.5
 If you don't have the .NET framework installed, please visit the [.NET download page](https://www.microsoft.com/net/download). You will need at least version 4.5 to run this software.
 
-## VC++ Runtime
-You may also need the latest version of the [Visual C++ Redistributable Package](https://support.microsoft.com/en-us/kb/2977003) if it was not installed with the .NET framework.
+If you get any errors when trying to work with DICOM files, try installing the latest version of the [Visual C++ Redistributable Package](https://support.microsoft.com/en-us/kb/2977003).
 
 ## GDCM Runtime
-Please install the 64-bit Windows version of the [GDCM Runtime](https://github.com/malaterre/GDCM/releases), preferably [version 2.6.5](https://github.com/malaterre/GDCM/releases/download/v2.6.5/GDCM-2.6.5-Windows-x86_64.exe).
+Install the 64-bit Windows version of the [GDCM Runtime](https://github.com/malaterre/GDCM/releases) (GDCM-2.6.5-Windows-x86_64.exe), preferably [version 2.6.5](https://github.com/malaterre/GDCM/releases/download/v2.6.5/GDCM-2.6.5-Windows-x86_64.exe). When prompted during installation, be sure to add GDCM to the PATH. This will make it visible to the CHOP-fMRU_Assistant software.
 
 ## Downloading the Software
 To quickly get started with the application, simply [download this zip file](https://github.com/overtone1000/CHOP-fMRU_Assistant/raw/master/CHOP-fMRU_Assistant_Release.zip), which contains the current stable release version. Extract the folder to your file system and run the **CHOP-fMRU_Assistant** application.
