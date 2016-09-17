@@ -1,7 +1,14 @@
 ## .NET 4.5
 If you don't have the .NET framework installed, please visit the [.NET download page](https://www.microsoft.com/net/download). You will need at least version 4.5 to run this software.
 
-You should also install the Visual Studio 2015 64-bit version of the [Visual C++ Redistributable Package](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+You should also install the following versions of the [Visual C++ Redistributable Package](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+* Visual Studio 2015 64-bit
+* Visual Studio 2013 64-bit
+* Visual Studio 2010 64-bit
+* Visual Studio 2008 64-bit
+* Visual Studio 2005 64-bit
+
+Some of these things may already be installed on your system. Check your installed program list to fill in the gaps.
 
 ## GDCM Runtime
 Install the 64-bit Windows [GDCM Runtime](https://github.com/malaterre/GDCM/releases), version 2.6.5 (GDCM-2.6.5-Windows-x86_64.exe). Here is a [direct link](https://github.com/malaterre/GDCM/releases/download/v2.6.5/GDCM-2.6.5-Windows-x86_64.exe) to the installation file. When prompted during installation, be sure to add GDCM to the PATH. This will make it visible to the CHOP-fMRU_Assistant software.
