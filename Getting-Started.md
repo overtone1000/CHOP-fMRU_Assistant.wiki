@@ -1,10 +1,7 @@
 ## .NET 4.5
 If you don't have the .NET framework installed, please visit the [.NET download page](https://www.microsoft.com/net/download). You will need at least version 4.5 to run this software.
 
-You should also install the following versions of the [Visual C++ Redistributable Package](https://support.microsoft.com/en-us/kb/2977003):
-* Visual Studio 2015 64-bit & 32-bit
-* Visual Studio 2013 64-bit & 32-bit
-* Visual Studio 2012 64-bit & 32-bit
+You should also install the Visual Studio 2015 64-bit & 32-bit versions of the [Visual C++ Redistributable Package](https://support.microsoft.com/en-us/kb/2977003). If you get errors, install the 2013 and 2012 versions as well.
 
 Some of these things may already be installed on your system. Check your installed program list to fill in the gaps.
 
