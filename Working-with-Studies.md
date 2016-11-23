@@ -1,11 +1,20 @@
-## Importing a Study
-Raw DICOM files must first be acquired from your PACS. While your imaging library may be able to perform this task for you, it is more convenient to configure a DICOM Network utility to download the files directly from PACS. We use the [Santec DICOM Viewer](http://www.santec.lu/project/dicom/download), a free tool. Your PACS administrator will need to assist you with its configuration.
+## Importing a Study from PACS
+The simplest way to use **CHOP-fMRU Assistant** is to enable its PACS network functionality to download from and upload to PACS directly. If you have not yet done so, follow these instructions to configure the program for PACS communication. To download a study:
+1. In the menu bar, select _Study -> Import from PACS_.
+2. A new form will open. Enter the patient's name (lasttname,firstname) or MRN and click the _Query_ button.
+3. Select the desired patient in the patient list. The study list will be populated.
+4. Select the desired study in the study list. The series lies will be populated.
+5. Select the desired series in the series list.
+6. Click _Download_.
+7. The status of the download from PACS will be shown in the bottom status bar. Once complete, this form will automatically close and the study will be imported into the **CHOP-fMRU Assistant** database.
 
-To import a study into the database, open the _Study_ menu item and select _Import Study_. 
+## Importing a Study from the Local Drive
+If you wish to import a study from your local hard drive or portable media:
+1. In the menu bar, select _Study -> Import from local_.
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ImportStudy1.JPG)
 
-Navigate to the directory containing the DICOM files and click _OK_. 
+2. Navigate to the directory containing the DICOM files and click _OK_. 
 
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ImportStudy2.JPG)
 
