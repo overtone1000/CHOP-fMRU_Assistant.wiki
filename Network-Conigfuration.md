@@ -4,6 +4,7 @@ The network functionality of **CHOP-fMRU Assitant** can streamline the tasks of 
 **Assistance may be needed from a PACS administrator.** Most PACS will only perform network communications with known network objects. Your PACS administrator may need to enter your computer's IP address or network name in association with a unique AETitle. Your PACS administrator will also need to provide you with the PACS IP address or network name, the PACS AETitle, and the preferred port for communication. Any program that performs network communications uses these parameters, so your PACS administrator will be familiar with these.
 
 Once these values are known, save them in **CHOP-fMRU Assistant**.
+
 1. In the menu, select _Settings→Network Settings_
 2. A new form will open. To insert a new PACS settings, push the _New_ button at the bottom of the form.
 3. Another new form will open. Input the PACS settings.
