@@ -13,11 +13,8 @@ The simplest way to use **CHOP-fMRU Assistant** is to enable its PACS network fu
 If you wish to import a study from your local hard drive or portable media:
 
 1. In the menu bar, select _Study -> Import from local_.
-
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ImportStudy1.JPG)
-
 2. Navigate to the directory containing the DICOM files and click _OK_. 
-
 ![](https://github.com/overtone1000/CHOP-fMRU_Assistant/blob/master/wiki/images/ImportStudy2.JPG)
 
 **The import process can be time consuming, as all DICOM headers are fixed when imported.** Beware that the program will recursively add any DICOM study found in this directory. This means that if multiple studies are contained in one directory, even if they are contained in subdirectories, these will be imported into the database. Once finished, the last imported study will be selected. This can be seen in the status bar at the bottom of the main form.
