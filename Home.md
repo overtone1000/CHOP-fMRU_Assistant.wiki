@@ -5,6 +5,7 @@
 [Getting Started](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Getting-Started)
 * [Downloading the Software](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Getting-Started#downloading-the-software)
 * [Configuring the Database](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Getting-Started#configuring-the-database)
+* [Configuring for Network Operations](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Network-Conigfuration)
 
 [Working with Studies](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Working-with-Studies)
 * [Importing a Study](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Working-with-Studies#importing-a-study)
