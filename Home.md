@@ -14,6 +14,6 @@
 
 [The Study Editor](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/The-Study-Editor)
 
-[Working with Results](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Creating-DICOM-Files-for-PACS)
-* [Creating DICOM Files](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Creating-DICOM-Files-for-PACS#uploading-results-to-pacs)
-* [Uploading to PACS](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Creating-DICOM-Files-for-PACS#uploading-results-to-pacs)
+[Working with Results](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Working-with-Results)
+* [Creating DICOM Files](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Working-with-Results#creating-dicom-files)
+* [Uploading to PACS](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Working-with-Results#uploading-results-to-pacs)
