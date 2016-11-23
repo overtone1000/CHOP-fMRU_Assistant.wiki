@@ -1,7 +1,7 @@
 ## Importing a Study from PACS
 The simplest way to use **CHOP-fMRU Assistant** is to enable its PACS network functionality to download from and upload to PACS directly. If you have not yet done so, follow [these instructions](https://github.com/overtone1000/CHOP-fMRU_Assistant/wiki/Network-Conigfuration) to configure the program for PACS communication. To download a study:
 
-1. In the menu bar, select _Study -> Import from PACS_.
+1. In the menu bar, select _Study→Import from PACS_.
 2. A new form will open. Enter the patient's name (lasttname,firstname) or MRN and click the _Query_ button.
 3. Select the desired patient in the patient list. The study list will be populated.
 4. Select the desired study in the study list. The series lies will be populated.
